@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <title>LR Info e Tecnologia | Desenvolvimento de Software Sob Medida</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Sistemas personalizados, APIs, automações e soluções digitais para escalar seu negócio. Turma360, Registro de Atendimento e Automação Android. LR Info e Tecnologia.">
+  <meta name="description" content="Sistemas personalizados, APIs, automações e soluções digitais. Chamaí Beleza, Finanças360, Turma360, Registro de Atendimento e Automação Android. LR Info e Tecnologia.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -677,6 +677,10 @@
       transform: scale(1.03);
     }
 
+    .sistema-preview img.crop-left {
+      object-position: left center;
+    }
+
     .sistema-tag {
       display: inline-flex;
       align-items: center;
@@ -1338,7 +1342,7 @@
 
       <div class="hero-stats">
         <div class="stat-item">
-          <div class="stat-value">3<span>+</span></div>
+          <div class="stat-value">5<span>+</span></div>
           <div class="stat-label">Sistemas ativos</div>
         </div>
         <div class="stat-item">
@@ -1395,8 +1399,60 @@
       <div class="sistemas-header reveal">
         <div class="section-label">Portfólio</div>
         <h2 class="section-title">Sistemas implementados</h2>
-        <p class="section-desc">Soluções reais em produção — da gestão educacional à automação mobile.</p>
+        <p class="section-desc">Soluções reais em produção — agenda, finanças, gestão educacional e automação.</p>
       </div>
+
+      <!-- Chamaí Beleza -->
+      <article class="sistema-block reveal">
+        <div class="sistema-preview">
+          <img src="assets/chamai-beleza.png" alt="Página da Chamaí Beleza — sistema de agenda para estabelecimentos" width="800" height="500" loading="lazy">
+        </div>
+        <div class="sistema-info">
+          <div class="sistema-tag">✦ Agenda</div>
+          <h3>Chamaí Beleza</h3>
+          <p>Sistema de agenda para estabelecimentos. O cliente marca pelo link, a equipe vê o horário certo e o caixa fecha com o que foi atendido.</p>
+          <ul class="sistema-features">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Link próprio: o cliente marca no celular, sem app e sem conta
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Agenda da equipe com expediente, folga e bloqueio
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Caixa, comissão e sinal opcional de comparecimento
+            </li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- Finanças360 -->
+      <article class="sistema-block reverse reveal">
+        <div class="sistema-preview">
+          <img class="crop-left" src="assets/financas360.png" alt="Tela do Finanças360 — carteira da família em uma tela" width="800" height="500" loading="lazy">
+        </div>
+        <div class="sistema-info">
+          <div class="sistema-tag">✦ Finanças</div>
+          <h3>Finanças360</h3>
+          <p>O mês inteiro em uma tela. Carteira única da família, com login próprio para cada pessoa.</p>
+          <ul class="sistema-features">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Visão do mês em uma única tela
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Carteira compartilhada da família
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Cada pessoa entra com o próprio login
+            </li>
+          </ul>
+        </div>
+      </article>
 
       <!-- Turma360 -->
       <article class="sistema-block reveal">
@@ -1766,6 +1822,8 @@
         <div class="footer-col">
           <h4>Sistemas</h4>
           <ul>
+            <li><a href="#sistemas">Chamaí Beleza</a></li>
+            <li><a href="#sistemas">Finanças360</a></li>
             <li><a href="#sistemas">Turma360</a></li>
             <li><a href="#sistemas">Registro de atendimento</a></li>
             <li><a href="#sistemas">Automação Android</a></li>
